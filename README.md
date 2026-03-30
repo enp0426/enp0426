@@ -1,5 +1,6 @@
-## Hi there 👋
+# About me
 
+### 純粋な趣味でプログラムをいじり続けたい人生はロマンです！
 <!--
 **enp0426/enp0426** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
